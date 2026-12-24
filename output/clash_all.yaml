@@ -5,6 +5,42 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+  - name: 美国 加州 - undefinedms
+    type: vmess
+    server: 64.204.147.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 美国  - undefinedms
+    type: vmess
+    server: 40.27.216.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 伊朗 V2CROSS.COM - undefinedms
+    type: vmess
+    server: 151.242.31.105
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 美国 加州 - undefinedms
+    type: vmess
+    server: 64.204.147.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
   - name: TG-@vvkj11 - undefinedms
     type: vmess
     server: 23.227.39.11
@@ -148,7 +184,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪 德国 | DEU 13 - undefinedms
+  - name: 🇩🇪 德国 | DEU 9 - undefinedms
     type: vmess
     server: 151.242.31.105
     port: 11371
@@ -157,7 +193,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: 🇩🇪 德国 | DEU 14 - undefinedms
+  - name: 🇩🇪 德国 | DEU 10 - undefinedms
     type: vmess
     server: 64.204.147.71
     port: 1270
@@ -175,7 +211,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: '🇩🇪 德国 | DEU #13 - undefinedms'
+  - name: '🇩🇪 德国 | DEU #9 - undefinedms'
     type: vmess
     server: 151.242.31.105
     port: 11371
@@ -184,7 +220,7 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-  - name: '🇩🇪 德国 | DEU #14 - undefinedms'
+  - name: '🇩🇪 德国 | DEU #10 - undefinedms'
     type: vmess
     server: 64.204.147.71
     port: 1270
@@ -194,33 +230,6 @@ proxies:
     tls: true
     network: tcp
   - name: '🇮🇹 意大利 | ITA #5 - undefinedms'
-    type: vmess
-    server: 202.50.253.69
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU - undefinedms
-    type: vmess
-    server: 151.242.31.105
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇩🇪 德国 | DEU - undefinedms
-    type: vmess
-    server: 64.204.147.71
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 🇮🇹 意大利 | ITA - undefinedms
     type: vmess
     server: 202.50.253.69
     port: 11371
@@ -242,6 +251,96 @@ proxies:
       path: /github.com/Alvin9999
       headers:
         Host: ip18.6929198.xyz
+  - name: US - zhuhai.uk 04 - undefinedms
+    type: vmess
+    server: 185.215.132.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪 德国 | DEU - undefinedms
+    type: vmess
+    server: 82.153.62.180
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇩🇪 德国 | DEU - undefinedms
+    type: vmess
+    server: 57.131.151.126
+    port: 4443
+    uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+    alterId: 0
+    cipher: auto
+    tls: false
+    network: tcp
+  - name: 🇮🇹 意大利 | ITA - undefinedms
+    type: vmess
+    server: 202.50.253.96
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇮🇹 意大利 | ITA - undefinedms
+    type: vmess
+    server: 202.50.253.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇳🇱 荷兰 | NLD - undefinedms
+    type: vmess
+    server: 217.217.212.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA - undefinedms
+    type: vmess
+    server: 40.27.216.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA - undefinedms
+    type: vmess
+    server: 172.111.38.232
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA - undefinedms
+    type: vmess
+    server: 38.68.134.232
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 🇺🇸 美国 | USA - undefinedms
+    type: vmess
+    server: 104.247.222.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
   - name: 🇲🇽MX_1|1.2MB/s - undefinedms
     type: vmess
     server: 151.242.20.8
@@ -824,6 +923,10 @@ proxy-groups:
   - name: Auto Select
     type: url-test
     proxies:
+      - 美国 加州 - undefinedms
+      - 美国  - undefinedms
+      - 伊朗 V2CROSS.COM - undefinedms
+      - 美国 加州 - undefinedms
       - TG-@vvkj11 - undefinedms
       - TG-@vvkj11 - undefinedms
       - 防范境外势力渗透 - undefinedms
@@ -839,16 +942,23 @@ proxy-groups:
       - 🇺🇸 美国4|@ripaojiedian - undefinedms
       - 美国4|@ripaojiedian - undefinedms
       - 🇲🇽MX_1|1.2MB/s - undefinedms
-      - 🇩🇪 德国 | DEU 13 - undefinedms
-      - 🇩🇪 德国 | DEU 14 - undefinedms
+      - 🇩🇪 德国 | DEU 9 - undefinedms
+      - 🇩🇪 德国 | DEU 10 - undefinedms
       - 🇮🇹 意大利 | ITA 5 - undefinedms
-      - '🇩🇪 德国 | DEU #13 - undefinedms'
-      - '🇩🇪 德国 | DEU #14 - undefinedms'
+      - '🇩🇪 德国 | DEU #9 - undefinedms'
+      - '🇩🇪 德国 | DEU #10 - undefinedms'
       - '🇮🇹 意大利 | ITA #5 - undefinedms'
+      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
+      - US - zhuhai.uk 04 - undefinedms
       - 🇩🇪 德国 | DEU - undefinedms
       - 🇩🇪 德国 | DEU - undefinedms
       - 🇮🇹 意大利 | ITA - undefinedms
-      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
+      - 🇮🇹 意大利 | ITA - undefinedms
+      - 🇳🇱 荷兰 | NLD - undefinedms
+      - 🇺🇸 美国 | USA - undefinedms
+      - 🇺🇸 美国 | USA - undefinedms
+      - 🇺🇸 美国 | USA - undefinedms
+      - 🇺🇸 美国 | USA - undefinedms
       - 🇲🇽MX_1|1.2MB/s - undefinedms
       - 未知 VMESS-01 | free-nodes - undefinedms
       - 🇺🇸_US_美国_IPV4 (2) - undefinedms
@@ -901,6 +1011,10 @@ proxy-groups:
     type: select
     proxies:
       - Auto Select
+      - 美国 加州 - undefinedms
+      - 美国  - undefinedms
+      - 伊朗 V2CROSS.COM - undefinedms
+      - 美国 加州 - undefinedms
       - TG-@vvkj11 - undefinedms
       - TG-@vvkj11 - undefinedms
       - 防范境外势力渗透 - undefinedms
@@ -916,16 +1030,23 @@ proxy-groups:
       - 🇺🇸 美国4|@ripaojiedian - undefinedms
       - 美国4|@ripaojiedian - undefinedms
       - 🇲🇽MX_1|1.2MB/s - undefinedms
-      - 🇩🇪 德国 | DEU 13 - undefinedms
-      - 🇩🇪 德国 | DEU 14 - undefinedms
+      - 🇩🇪 德国 | DEU 9 - undefinedms
+      - 🇩🇪 德国 | DEU 10 - undefinedms
       - 🇮🇹 意大利 | ITA 5 - undefinedms
-      - '🇩🇪 德国 | DEU #13 - undefinedms'
-      - '🇩🇪 德国 | DEU #14 - undefinedms'
+      - '🇩🇪 德国 | DEU #9 - undefinedms'
+      - '🇩🇪 德国 | DEU #10 - undefinedms'
       - '🇮🇹 意大利 | ITA #5 - undefinedms'
+      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
+      - US - zhuhai.uk 04 - undefinedms
       - 🇩🇪 德国 | DEU - undefinedms
       - 🇩🇪 德国 | DEU - undefinedms
       - 🇮🇹 意大利 | ITA - undefinedms
-      - 🇫🇷_FR_法国->🇨🇦_CA_加拿大 - undefinedms
+      - 🇮🇹 意大利 | ITA - undefinedms
+      - 🇳🇱 荷兰 | NLD - undefinedms
+      - 🇺🇸 美国 | USA - undefinedms
+      - 🇺🇸 美国 | USA - undefinedms
+      - 🇺🇸 美国 | USA - undefinedms
+      - 🇺🇸 美国 | USA - undefinedms
       - 🇲🇽MX_1|1.2MB/s - undefinedms
       - 未知 VMESS-01 | free-nodes - undefinedms
       - 🇺🇸_US_美国_IPV4 (2) - undefinedms
